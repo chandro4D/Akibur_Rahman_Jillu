@@ -34,13 +34,13 @@ const Navbar = () => {
                 }`}
         >
 
-            <div className="w-full flex justify-between items-center px-6 pt-[30px] max-w-screen-xl mx-auto">
+            <div className=" w-full flex justify-between items-center px-6 pt-[30px] max-w-screen-xl mx-auto">
                 {/* Logo */}
                 <h1
-                    className="text-2xl pl-[100px] font-bold  cursor-pointer"
+                    className="text-3xl pl-[100px] font-poppins font-extrabold  cursor-pointer"
                     onClick={() => scrollToSection("home")}
                 >
-                    <span className="text-pink-300">A</span>Kibur  <span className="text-pink-300 ml-2">R</span>ahman <span className="text-pink-300 ml-2">J</span>illu
+                    <span className="text-pink-300">A</span>kibur  <span className="text-pink-300 ml-2">R</span>ahman <span className="text-pink-300 ml-2">J</span>illu
                 </h1>
 
                 {/* Desktop Menu */}
